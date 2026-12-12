@@ -885,3 +885,17 @@ footer, .site-footer { background: #05030A; border-top: 1px solid rgb(188 111 24
   .site-nav a:not(.btn) { padding: 0 7px; font-size: 13.5px; }
   .site-nav .btn { padding-inline: 14px; margin-left: 4px; }
 }
+/* PBA course page: the paper at a glance */
+.paper-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); margin-bottom: var(--space-5); }
+.paper-card { padding: var(--space-6); border-radius: 22px; background: var(--paper-raised); border: 1.5px solid var(--line); }
+.paper-card__sec { margin: 0 0 var(--space-2); font: 700 13px/1 var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--brand-strong); }
+.paper-card h3 { margin: 0 0 var(--space-4); font: 700 24px/1.2 var(--font-display); }
+.paper-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.paper-card li { display: flex; gap: var(--space-3); align-items: baseline; }
+.paper-card li b { flex: none; min-width: 2.2em; padding: 2px 8px; border-radius: 8px; background: rgb(137 44 220 / 0.16); color: var(--brand-strong); font: 700 14px/1.4 var(--font-display); text-align: center; }
+@media (max-width: 760px) { .paper-grid { grid-template-columns: 1fr; } }
+.lec-ch__t small { display: block; margin-top: 2px; font: 500 14px/1.4 var(--font-body); color: var(--ink-muted); }
+.course-viz__table { border-collapse: collapse; font-size: 13px; }
+.course-viz__table th, .course-viz__table td { border: 1px solid #333; padding: 4px 8px; text-align: left; }
+.course-viz__out--blue { background: #ADD8E6; }
+.course-viz__img { display: block; width: 120px; height: 70px; margin: 6px auto 0; border: 2px solid #000; background: linear-gradient(160deg, #6BA8D6, #2E5E8C 60%, #3F7A3A); }
